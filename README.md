@@ -15,14 +15,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=24C6DC&center=true&vCenter=true&width=700&height=45&lines=Integrated+M.Tech+Software+Engineering+%40+VIT+Vellore;AI%2FML+Intern+%40+Persistent+Systems;Published+patent+%E2%80%A2+8%C3%97+hackathon+podiums+%F0%9F%8F%86;I+turn+ideas+into+working+products+%F0%9F%9A%80" alt="Typing SVG"/>
 </p>
 
-```bash
-$ whoami     → aaron-alphons-thomas
-$ education  → integrated-m.tech software-engineering @ vit-vellore • cgpa 9.41
-$ focus      → ai/ml • computer-vision • rag • embedded-iot • full-stack
-$ stack      → python • java • typescript • fastapi • pytorch • yolov8 • esp32 • stm32
-$ status     → online & building · open to SWE / AI-ML / embedded roles
-```
-
 <p align="center">
   <img src="https://img.shields.io/badge/CGPA-9.41-24c6dc?style=for-the-badge&logo=academia&logoColor=white"/>
   <img src="https://img.shields.io/badge/Patent-Published-7f5af0?style=for-the-badge&logo=bookstack&logoColor=white"/>
