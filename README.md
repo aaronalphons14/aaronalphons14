@@ -17,25 +17,18 @@
 
 ```bash
 $ whoami     → aaron-alphons-thomas
-$ education  → integrated-m.tech software-engineering @ vit-vellore • cgpa 9.39
+$ education  → integrated-m.tech software-engineering @ vit-vellore • cgpa 9.41
 $ focus      → ai/ml • computer-vision • rag • embedded-iot • full-stack
 $ stack      → python • java • typescript • fastapi • pytorch • yolov8 • esp32 • stm32
 $ status     → online & building · open to SWE / AI-ML / embedded roles
 ```
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CGPA-9.39-24c6dc?style=for-the-badge&logo=academia&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CGPA-9.41-24c6dc?style=for-the-badge&logo=academia&logoColor=white"/>
   <img src="https://img.shields.io/badge/Patent-Published-7f5af0?style=for-the-badge&logo=bookstack&logoColor=white"/>
   <img src="https://img.shields.io/badge/Hackathons-8%C3%97%20Podium%20%2F%20Finalist-f59e0b?style=for-the-badge&logo=devpost&logoColor=white"/>
   <img src="https://img.shields.io/badge/Persistent%20Systems-AI%2FML%20Intern-fd5f07?style=for-the-badge&logo=persistent&logoColor=white"/>
   <img src="https://komarev.com/ghpvc/?username=aaronalphons14&label=Profile%20Views&color=302b63&style=for-the-badge" alt="views"/>
-</p>
-
-<!-- ═══════════════════════════ QUOTE ═══════════════════════════ -->
-<h3 align="center">💭 Quote of the Moment</h3>
-<p align="center"><sub>Changes on every visit, so refresh for a new one ✨</sub></p>
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote"/>
 </p>
 
 ---
@@ -53,7 +46,7 @@ $ status     → online & building · open to SWE / AI-ML / embedded roles
 
 ## 👨‍💻 About
 
-I'm a fourth-year **Integrated M.Tech (Software Engineering)** student at **VIT Vellore** with a **CGPA of 9.39**. My strengths are AI/ML, Python and Java, and I have hands-on embedded experience on **STM32, Raspberry Pi and ESP32**.
+I'm a fourth-year **Integrated M.Tech (Software Engineering)** student at **VIT Vellore** with a **CGPA of 9.41**. My strengths are AI/ML, Python and Java, and I have hands-on embedded experience on **STM32, Raspberry Pi and ESP32**.
 
 - **What I build:** computer vision and ML systems (YOLOv8, OpenCV, RAG) and IoT solutions that connect sensors, firmware and web dashboards.
 - **Track record:** published patent on earthquake and weather early warning, **2nd place at Megathon'26**, **Top 13 (All India) at SanDisk Cerebrum** and an AI/ML internship at **Persistent Systems**.
@@ -198,12 +191,13 @@ Tamil/English voice interaction (speech-to-text, text-to-speech, on-device trans
   <img src="https://ghchart.rshah.org/24c6dc/aaronalphons14" width="90%" alt="contribution heatmap"/>
 </p>
 
-<h4 align="center">🐍 Contribution Snake</h4>
+<h4 align="center">🏙️ 3D Contribution City</h4>
+<p align="center"><sub>Every commit raises a tower, regenerated daily by a GitHub Action</sub></p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaronalphons14/aaronalphons14/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aaronalphons14/aaronalphons14/output/github-contribution-grid-snake.svg"/>
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/aaronalphons14/aaronalphons14/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaronalphons14/aaronalphons14/output/profile-night-rainbow.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aaronalphons14/aaronalphons14/output/profile-season-animate.svg"/>
+    <img alt="3D contribution city" src="https://raw.githubusercontent.com/aaronalphons14/aaronalphons14/output/profile-night-rainbow.svg" width="100%"/>
   </picture>
 </p>
 
