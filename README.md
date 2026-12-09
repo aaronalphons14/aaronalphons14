@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24c6dc&height=230&section=header&text=Aaron%20Alphons%20Thomas&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20Embedded%20%26%20IoT%20%E2%80%A2%20Full-Stack&descSize=18&descAlignY=57&animation=twinkling" width="100%" alt="header"/>
+  <img src="assets/header.svg" width="100%" alt="header"/>
 </p>
 
 <p align="center">
@@ -218,5 +218,5 @@ I'm open to talking about **Software Engineering, AI/ML, Computer Vision and Emb
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24c6dc,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="footer"/>
+  <img src="assets/footer.svg" width="100%" alt="footer"/>
 </p>
